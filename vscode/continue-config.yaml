@@ -1,0 +1,42 @@
+name: RIVA Local
+version: 1.0.0
+schema: v1
+
+models:
+  # GPU 1 — Qwen2.5-Coder-7B
+  - name: RIVA Coder 7B
+    provider: openai
+    model: riva-coder
+    apiBase: http://127.0.0.1:8000/v1
+    apiKey: YOUR_LOCAL_RIVA_API_KEY
+
+    capabilities:
+      - tool_use
+
+    defaultCompletionOptions:
+      contextLength: 6144
+      maxTokens: 3072
+      temperature: 0.2
+
+    roles:
+      - chat
+      - edit
+      - apply
+
+  # GPU 0 — Qwen3-8B
+  - name: RIVA Qwen 8B
+    provider: openai
+    model: riva-chat
+    apiBase: http://127.0.0.1:8000/v1
+    apiKey: YOUR_LOCAL_RIVA_API_KEY
+
+    capabilities:
+      - tool_use
+
+    defaultCompletionOptions:
+      contextLength: 6144
+      maxTokens: 3072
+      temperature: 0.3
+
+    roles:
+      - chat
