@@ -1,4 +1,32 @@
+<div align="center">
+
+<img src="docs/riva-visual.svg" alt="RIVA intelligent assistant — six architecture components" width="900"/>
+
 # RIVA — Rishav Intelligent Virtual Assistant
+
+**Dual-model intelligence · Cloud GPU inference · Developer integration**
+
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](requirements.txt) [![Kaggle](https://img.shields.io/badge/Kaggle-Dual_T4-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](kaggle/) [![Supabase](https://img.shields.io/badge/Supabase-State-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)](database/) [![Cloudflare](https://img.shields.io/badge/Cloudflare-Gateway-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](cloudflare/)
+
+[Quick start](#1-requirements) · [Architecture](docs/ARCHITECTURE.md) · [VS Code](#6-configure-continue-in-vs-code) · [Security](SECURITY.md)
+
+</div>
+
+---
+
+## Explore RIVA
+
+| 🧠 Intelligence | ⚡ Infrastructure |
+| :--- | :--- |
+| **Chat & reasoning** — Qwen3-8B | **GPU inference** — [Kaggle notebook](kaggle/) |
+| **Code assistant** — Qwen2.5-Coder-7B | **Persistent state** — [Supabase SQL](database/) |
+| **IDE integration** — [Continue configuration](vscode/) | **Edge gateway** — [Cloudflare Worker](cloudflare/) |
+| **OpenAI-compatible API** — [Python bridge](server.py) | **Security guidance** — [Security policy](SECURITY.md) |
+
+> [!TIP]
+> New to RIVA? Follow the setup sequence below: Supabase → Kaggle → optional Cloudflare → local bridge → VS Code.
+
+---
 
 RIVA is a two-model assistant runtime designed for a Kaggle dual-T4 session, with a Supabase-backed state store, an optional Cloudflare Worker dashboard/API, and a local OpenAI-compatible bridge for Continue in VS Code.
 
