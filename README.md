@@ -8,7 +8,9 @@
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](requirements.txt) [![Kaggle](https://img.shields.io/badge/Kaggle-Dual_T4-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](kaggle/) [![Supabase](https://img.shields.io/badge/Supabase-State-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)](database/) [![Cloudflare](https://img.shields.io/badge/Cloudflare-Gateway-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](cloudflare/)
 
-[Quick start](#1-requirements) · [Architecture](docs/ARCHITECTURE.md) · [VS Code](#6-configure-continue-in-vs-code) · [Security](SECURITY.md)
+[![Launch RIVA AI](https://img.shields.io/badge/LAUNCH-RIVA_AI-7C3AED?style=for-the-badge&logo=cloudflare&logoColor=white)](https://riva-ai.officialtips527.workers.dev/)
+
+[Open RIVA Web Dashboard](https://riva-ai.officialtips527.workers.dev/) · [Quick start](#1-requirements) · [Architecture](docs/ARCHITECTURE.md) · [VS Code](#6-configure-continue-in-vs-code) · [Security](SECURITY.md)
 
 </div>
 
@@ -144,7 +146,7 @@ The Worker is a separate JavaScript deployment. It is not run inside Kaggle.
 | `RIVA_RUNTIME_HOSTS` | No | Comma-separated extra allowed Gradio/tunnel host suffixes, only if needed |
 
 7. Save and deploy again after adding secrets.
-8. Open the Worker URL. Sign in with `RIVA_ACCESS_USER` and `RIVA_ACCESS_PASSWORD`.
+8. Open the [RIVA Worker dashboard](https://riva-ai.officialtips527.workers.dev/). Sign in with `RIVA_ACCESS_USER` and `RIVA_ACCESS_PASSWORD`.
 9. Once Kaggle is online, the Worker reads the current runtime URL from Supabase `app_state`.
 
 **Important:** do not set the Worker access username/password equal to the Kaggle Gradio username/password unless you deliberately want that. They protect different layers. The Worker also needs the Gradio credentials to authenticate to the Kaggle-hosted Gradio app.
