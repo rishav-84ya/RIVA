@@ -20,6 +20,8 @@
 
 ## Intelligence fabric
 
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/rishav-84ya/riva?utm_source=readme&utm_medium=badge)
+
 <img src="docs/riva-intelligence-fabric.svg" width="100%" alt="Animated RIVA client, gateway, runtime, state and dual GPU architecture"/>
 
 | Layer | Explore |
