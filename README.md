@@ -18,6 +18,19 @@
 
 ---
 
+## Intelligence fabric
+
+<img src="docs/riva-intelligence-fabric.svg" width="100%" alt="Animated RIVA client, gateway, runtime, state and dual GPU architecture"/>
+
+| Layer | Explore |
+|---|---|
+| Reasoning and coding | [Dual-model Kaggle runtime](kaggle/RIVA_Kaggle_All_In_One.ipynb) |
+| Developer experience | [Continue configuration](vscode/) · [Local API bridge](server.py) |
+| Persistent state | [Supabase schema](database/riva_supabase.sql) |
+| Edge connectivity | [Cloudflare gateway](cloudflare/worker.js) · [Dashboard](https://riva-ai.officialtips527.workers.dev/) |
+
+> RIVA connects independently deployed components. The animated diagram represents architecture, not live service status.
+
 ## Inside the intelligence platform
 
 <div align="center">
