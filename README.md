@@ -1,20 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:087F35&height=220&section=header&text=RIVA%20AI&fontSize=38&fontColor=FFFFFF&animation=fadeIn" alt="RIVA AI"/>
+<img src="docs/riva-cinematic-core.svg" width="100%" alt="RIVA cinematic animated dual-model neural core"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=39FF88&center=true&vCenter=true&width=650&lines=Dual%20models;GPU%20runtime;Cloud%20gateway" alt="Dual models | GPU runtime | Cloud gateway"/>
-
-| **Dual models** | **GPU runtime** | **Cloud gateway** |
-| :---: | :---: | :---: |
-| ![Project](https://img.shields.io/badge/PROJECT-000000?style=for-the-badge&labelColor=087F35) | ![Code](https://img.shields.io/badge/SOURCE-000000?style=for-the-badge&logo=github) | ![Lab](https://img.shields.io/badge/RISHAV-LAB-087F35?style=for-the-badge) |
-
-</div>
-
----
-
-<div align="center">
-
-<img src="docs/riva-visual.svg" alt="RIVA intelligent assistant — six architecture components" width="900"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1100&color=62E8FF&center=true&vCenter=true&width=700&lines=Reasoning+%2B+Code;Two+Models.+One+Platform.;Cloud+GPU+%2F+Developer+Intelligence" alt="Reasoning and code — two models, one platform"/>
 
 # RIVA — Rishav Intelligent Virtual Assistant
 
@@ -29,6 +17,17 @@
 </div>
 
 ---
+
+## Inside the intelligence platform
+
+<div align="center">
+<img src="docs/riva-visual.svg" alt="RIVA architecture components" width="900"/>
+</div>
+
+| Reasoning core | Coding core | Compute layer |
+| :---: | :---: | :---: |
+| **Qwen3-8B** | **Qwen2.5-Coder-7B** | **2 × NVIDIA T4** |
+| Chat and reasoning | Code assistance | Kaggle GPU runtime |
 
 ## Explore RIVA
 
