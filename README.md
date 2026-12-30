@@ -18,6 +18,19 @@
 
 ---
 
+## How RIVA handles a request
+
+A chat question and a code completion take different paths through RIVA. The [Kaggle runtime](kaggle/RIVA_Kaggle_All_In_One.ipynb) keeps both models loaded on separate T4 GPUs so you can switch tasks without reloading model weights.
+
+| Task | Model ID | Where it runs |
+| --- | --- | --- |
+| Explain a concept or reason through a question | `riva-chat` | Qwen3-8B on GPU 0 |
+| Generate code or explain a function | `riva-coder` | Qwen2.5-Coder-7B on GPU 1 |
+
+**Try both paths.** Ask the chat model to explain why accuracy can be misleading on imbalanced fraud data. Then ask the coding model to write a Python function that reports precision and recall from held-out predictions. Check its output against a small example with known labels.
+
+The dashboard can load while the GPU session is offline. If you can open the page but receive no response, check the [start-up order](#7-start-up-order) and the [runtime connection](docs/ARCHITECTURE.md).
+
 ## Intelligence fabric
 
 [![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/rishav-84ya/riva?utm_source=readme&utm_medium=badge)
