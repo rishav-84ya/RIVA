@@ -1,5 +1,19 @@
 <div align="center">
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:087F35&height=220&section=header&text=RIVA%20AI&fontSize=38&fontColor=FFFFFF&animation=fadeIn" alt="RIVA AI"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=39FF88&center=true&vCenter=true&width=650&lines=Dual%20models;GPU%20runtime;Cloud%20gateway" alt="Dual models | GPU runtime | Cloud gateway"/>
+
+| **Dual models** | **GPU runtime** | **Cloud gateway** |
+| :---: | :---: | :---: |
+| ![Project](https://img.shields.io/badge/PROJECT-000000?style=for-the-badge&labelColor=087F35) | ![Code](https://img.shields.io/badge/SOURCE-000000?style=for-the-badge&logo=github) | ![Lab](https://img.shields.io/badge/RISHAV-LAB-087F35?style=for-the-badge) |
+
+</div>
+
+---
+
+<div align="center">
+
 <img src="docs/riva-visual.svg" alt="RIVA intelligent assistant — six architecture components" width="900"/>
 
 # RIVA — Rishav Intelligent Virtual Assistant
