@@ -18,6 +18,8 @@
 
 ---
 
+![Animated illustration of Inference routes](docs/project-motion.svg)
+
 ## How RIVA handles a request
 
 A chat question and a code completion take different paths through RIVA. The [Kaggle runtime](kaggle/RIVA_Kaggle_All_In_One.ipynb) keeps both models loaded on separate T4 GPUs so you can switch tasks without reloading model weights.
@@ -201,7 +203,7 @@ The local bridge runs on your PC. It discovers the current Gradio URL from Supab
 ### Windows PowerShell
 
 ```powershell
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/rishav-84ya/RIVA.git
 cd RIVA
 
 py -m venv .venv
@@ -300,3 +302,11 @@ If your installed Continue version uses a newer config schema, use its current Y
 - `server.py` is a separate local bridge for Continue/VS Code.
 - The Worker JavaScript, SQL schema and local Python bridge cannot be merged into one executable Python notebook because they run in different environments. The notebook includes the runbook and all runtime cells; companion source files remain separate and are referenced here.
 - The notebook's two-model configuration is text-only for Qwen3-8B/Qwen2.5-Coder-7B; do not assume native image input is supported by those model checkpoints.
+
+---
+
+<p align="center">
+  <a href="https://github.com/rishav-84ya"><img src="https://raw.githubusercontent.com/rishav-84ya/rishav-84ya/main/art/rishav.png" width="54" height="54" alt="Rishav Chaurasiya pixel portrait"></a><br>
+  <strong>Rishav Chaurasiya</strong><br>
+  <a href="https://github.com/rishav-84ya">GitHub profile · @rishav-84ya</a> &nbsp; · &nbsp; <a href="https://github.com/rishav-84ya/RIVA">Repository</a> &nbsp; · &nbsp; <a href="https://github.com/rishav-84ya?tab=repositories">All projects</a>
+</p>
